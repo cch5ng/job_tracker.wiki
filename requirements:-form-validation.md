@@ -15,3 +15,7 @@ Required fields
 * format (probably set a default)
 * contact
 * date/time
+
+## UX notes
+
+https://www.nngroup.com/articles/required-fields/
