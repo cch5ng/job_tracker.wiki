@@ -7,3 +7,11 @@ Required fields
 * company
 * description
 * source (?)
+
+## event form validation
+
+Required fields
+
+* format (probably set a default)
+* contact
+* date/time
