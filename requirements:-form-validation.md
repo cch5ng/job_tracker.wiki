@@ -36,3 +36,5 @@ Required fields
 ## UX notes
 
 https://www.nngroup.com/articles/required-fields/
+
+https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
