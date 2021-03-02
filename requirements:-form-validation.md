@@ -1,4 +1,4 @@
-## job form validation
+## FE/BE job form validation
 
 Required fields
 
@@ -8,7 +8,7 @@ Required fields
 * description
 * source (?)
 
-## event form validation
+## FE/BE event form validation
 
 Required fields
 
