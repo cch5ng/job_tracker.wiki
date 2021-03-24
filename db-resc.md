@@ -3,3 +3,18 @@ review of relationships
 https://www.tutorialspoint.com/dbms/er_model_basic_concepts.htm
 
 https://www.postgresqltutorial.com/postgresql-alter-table/
+
+------
+
+```
+ALTER TABLE company 
+RENAME COLUMN financial_notes 
+TO financial;
+
+ALTER TABLE company 
+RENAME COLUMN summary 
+TO description;
+
+ALTER TABLE company 
+ADD COLUMN purpose VARCHAR (1024);
+```
