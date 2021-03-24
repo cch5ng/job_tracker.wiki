@@ -17,4 +17,7 @@ TO description;
 
 ALTER TABLE company 
 ADD COLUMN purpose VARCHAR (1024);
+
+ALTER TABLE job 
+DROP COLUMN company_name;
 ```
