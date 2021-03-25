@@ -7,6 +7,7 @@ https://www.postgresqltutorial.com/postgresql-alter-table/
 https://www.postgresqltutorial.com/postgresql-foreign-key/
 
 ------
+done
 
 ```
 ALTER TABLE company 
@@ -20,6 +21,21 @@ TO description;
 ALTER TABLE company 
 ADD COLUMN purpose VARCHAR (1024);
 
+```
+
+todo
+
+```
+ALTER TABLE company 
+ADD COLUMN user_guid VARCHAR (64);
+
+
+```
+
+can be done after testing all other changes
+
+
+```
 ALTER TABLE job 
 DROP COLUMN company_name;
 ```
