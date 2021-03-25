@@ -21,11 +21,6 @@ TO description;
 ALTER TABLE company 
 ADD COLUMN purpose VARCHAR (1024);
 
-```
-
-todo
-
-```
 ALTER TABLE company 
 ADD COLUMN user_guid VARCHAR (64);
 
@@ -35,7 +30,7 @@ FOREIGN KEY (user_guid)
 REFERENCES job_tracker_user(guid);
 ```
 
-can be done after testing all other changes
+todo (can be done after testing all other changes)
 
 
 ```
