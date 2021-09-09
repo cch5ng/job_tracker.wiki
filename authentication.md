@@ -19,6 +19,9 @@
 3 update required configs on the application (get fields probably for Application URIs)
 
 
+looks like the server env var, `AUTH0_DOMAIN` is actually defined on the Google side, as `Authorized JavaScript origins`
+
+
 
 ### Google Dev Console
 
