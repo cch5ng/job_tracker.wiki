@@ -11,8 +11,13 @@
 ### Auth0
 
 1 create new tenant with prod label
+
+
 2 create new application on that tenant
+
+
 3 update required configs on the application (get fields)
+
 
 ### Google Dev Console
 
