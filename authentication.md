@@ -46,3 +46,8 @@ looks like the server env var, `AUTH0_DOMAIN` and client env var, `REACT_APP_AUT
 ### Server integration
 
 * https://auth0.com/docs/quickstart/backend/nodejs
+
+
+## Google
+
+https://support.google.com/googleapi/answer/6158849
