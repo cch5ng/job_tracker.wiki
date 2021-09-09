@@ -19,7 +19,7 @@
 3 update required configs on the application (get fields probably for Application URIs)
 
 
-looks like the server env var, `AUTH0_DOMAIN` is actually defined on the Google side, as `Authorized JavaScript origins`
+looks like the server env var, `AUTH0_DOMAIN` and client env var, `REACT_APP_AUTH0_DOMAIN` are actually defined on the Google side, as `Authorized JavaScript origins`
 
 
 
