@@ -43,6 +43,8 @@ looks like the server env var, `AUTH0_DOMAIN` and client env var, `REACT_APP_AUT
 
 * https://auth0.com/docs/connections/social/google
 
+* https://marketplace.auth0.com/integrations/google-social-connection
+
 ### Server integration
 
 * https://auth0.com/docs/quickstart/backend/nodejs
