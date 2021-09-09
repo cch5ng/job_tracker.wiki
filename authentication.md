@@ -16,7 +16,8 @@
 2 create new application on that tenant
 
 
-3 update required configs on the application (get fields)
+3 update required configs on the application (get fields probably for Application URIs)
+
 
 
 ### Google Dev Console
