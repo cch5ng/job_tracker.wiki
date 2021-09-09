@@ -21,6 +21,11 @@
 
 ### Google Dev Console
 
+1 set up new application
+
+
+2 enable authentication
+
 
 ------
 
