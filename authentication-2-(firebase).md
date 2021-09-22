@@ -14,4 +14,10 @@ retest
 
 deploy
 
+## temp place the firebase auth logic (FE) into App.js then figure out how to refactor it
+
+probably the nesting of context above Home is not that great
+
+------
+
 ## resc
