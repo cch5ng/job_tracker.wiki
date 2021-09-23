@@ -2,9 +2,21 @@
 
 installation
 
+* covered for FE/dev
+
 configuration
 
+* covered for FE/dev
+
 code updates
+
+* added test link to signup
+
+* 0-(TODO) figure out how to use the response for email signup
+
+* 0-(TODO) transfer over logic for login
+
+* 0-(TODO) also figure in the logic for auth context (? is it still needed or is the call made to firebase auth from the other logged in views)
 
 test
 
