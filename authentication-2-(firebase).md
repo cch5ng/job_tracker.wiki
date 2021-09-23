@@ -18,6 +18,8 @@ code updates
 
 * 0-(TODO) also figure in the logic for auth context (? is it still needed or is the call made to firebase auth from the other logged in views)
 
+* 0-(TODO) refactor do not think the Authenticated/Unauthenticated components are necessary, think for each view will be checking the auth status against firebase so all the routes should be defined at a root component
+
 test
 
 remove old auth0 code + configuration
