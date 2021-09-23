@@ -46,7 +46,7 @@ probably the nesting of context above Home is not that great
 
 * remove or refactor sessionToken (get it from fb, not from context)
 
-* fix userEmail ref
+* fix userEmail ref (get from fb, not context)
 
 * fix getUserGuid
 
