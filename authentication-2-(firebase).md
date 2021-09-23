@@ -53,3 +53,5 @@ probably the nesting of context above Home is not that great
 * fix login
 
 * update logic for setting userGuid (signup and logic)
+
+* remove auth0 logic
