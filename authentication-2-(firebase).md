@@ -39,3 +39,17 @@ probably the nesting of context above Home is not that great
 ------
 
 ## resc
+
+------
+
+### 092321 > pm2
+
+* remove or refactor sessionToken (get it from fb, not from context)
+
+* fix userEmail ref
+
+* fix getUserGuid
+
+* fix login
+
+* update logic for setting userGuid (signup and logic)
