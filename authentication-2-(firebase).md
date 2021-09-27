@@ -46,7 +46,7 @@ probably the nesting of context above Home is not that great
 
 * X-(done)remove or refactor sessionToken (get it from fb, not from context)
 
-* 0-(TO TEST)fix userEmail ref (get from fb, not context)
+* X-(done) fix userEmail ref (get from fb, not context)
 
 * 0-fix getUserGuid
 
