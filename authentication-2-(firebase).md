@@ -54,6 +54,8 @@ probably the nesting of context above Home is not that great
 
    * fixed the bad setters
 
+* 0-fix signup (what should happen on BE)
+
 * 0-fix login
 
 * 0-fix logout (do a review of whole auth context)
