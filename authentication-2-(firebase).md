@@ -44,14 +44,20 @@ probably the nesting of context above Home is not that great
 
 ### 092321 > pm2
 
-* remove or refactor sessionToken (get it from fb, not from context)
+* X-(done)remove or refactor sessionToken (get it from fb, not from context)
 
-* fix userEmail ref (get from fb, not context)
+* 0-(TO TEST)fix userEmail ref (get from fb, not context)
 
-* fix getUserGuid
+* 0-fix getUserGuid
 
-* fix login
+   * need to rethink, should it require a sessionToken from the FE to BE (like the other api calls)
 
-* update logic for setting userGuid (signup and logic)
+   * fixed the bad setters
 
-* remove auth0 logic
+* 0-fix login
+
+* 0-fix logout (do a review of whole auth context)
+
+* 0-update logic for setting userGuid (signup and logic)
+
+* 0-remove auth0 logic
