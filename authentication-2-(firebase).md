@@ -56,6 +56,8 @@ probably the nesting of context above Home is not that great
 
 * 0-fix signup (what should happen on BE)
 
+   * handle what happens if the user exists on BE (via email)
+
 * 0-fix login
 
 * 0-fix logout (do a review of whole auth context)
