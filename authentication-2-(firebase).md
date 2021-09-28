@@ -40,6 +40,8 @@ probably the nesting of context above Home is not that great
 
 ## resc
 
+https://github.com/firebase/firebaseui-web/issues/877
+
 ------
 
 ### 092321 > pm2
