@@ -48,17 +48,19 @@ probably the nesting of context above Home is not that great
 
 * X-(done) fix userEmail ref (get from fb, not context)
 
+* 0-fix signup (what should happen on BE)
+
+   * handle what happens if the user exists on BE (via email)
+
+* 0-fix login
+
+
 * 0-fix getUserGuid
 
    * need to rethink, should it require a sessionToken from the FE to BE (like the other api calls)
 
    * fixed the bad setters
 
-* 0-fix signup (what should happen on BE)
-
-   * handle what happens if the user exists on BE (via email)
-
-* 0-fix login
 
 * 0-fix logout (do a review of whole auth context)
 
