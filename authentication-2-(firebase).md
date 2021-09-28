@@ -48,7 +48,7 @@ probably the nesting of context above Home is not that great
 
 * X-(done) fix userEmail ref (get from fb, not context)
 
-* 0-fix signup (what should happen on BE)
+* X-(done) fix signup (what should happen on BE)
 
    * handle what happens if the user exists on BE (via email)
 
