@@ -54,7 +54,7 @@ https://github.com/firebase/firebaseui-web/issues/877
 
    * handle what happens if the user exists on BE (via email)
 
-* 0-fix login
+* X-(done) fix login
 
 
 * 0-fix getUserGuid
