@@ -76,6 +76,8 @@ https://github.com/firebase/firebaseui-web/issues/877
 
 need to combine (on BE routes)
 
+https://firebase.google.com/docs/admin/setup?authuser=0
+
 https://github.com/expressjs/express/blob/master/examples/auth/index.js
 
 https://firebase.google.com/docs/auth/admin/verify-id-tokens?authuser=0
