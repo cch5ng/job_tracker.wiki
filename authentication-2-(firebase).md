@@ -86,17 +86,18 @@ https://firebase.google.com/docs/auth/admin/verify-id-tokens?authuser=0
 
 follow up items
 
+* 0-fix logout (do a review of whole auth context)
+
 * 0-fix getUserGuid
 
    * need to rethink, should it require a sessionToken from the FE to BE (like the other api calls)
 
    * fixed the bad setters
 
-
-* 0-fix logout (do a review of whole auth context)
-
 * 0-update logic for setting userGuid (signup and logic)
+
+* follow up from 100321 (need to update the auth flow that needs to happen to access the BE API)
 
 * 0-remove auth0 logic
 
-* follow up from 100321 (need to update the auth flow that needs to happen to access the BE API)
+* follow up testing (make sure nothing broke after removing auth0)
