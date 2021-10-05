@@ -86,7 +86,7 @@ https://firebase.google.com/docs/auth/admin/verify-id-tokens?authuser=0
 
 follow up items
 
-* 0-fix logout (do a review of whole auth context)
+* X-fix logout (do a review of whole auth context)
 
 * 0-fix getUserGuid
 
