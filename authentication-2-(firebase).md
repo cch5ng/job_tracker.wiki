@@ -79,3 +79,24 @@ need to combine (on BE routes)
 https://github.com/expressjs/express/blob/master/examples/auth/index.js
 
 https://firebase.google.com/docs/auth/admin/verify-id-tokens?authuser=0
+
+------
+
+### 100521
+
+follow up items
+
+* 0-fix getUserGuid
+
+   * need to rethink, should it require a sessionToken from the FE to BE (like the other api calls)
+
+   * fixed the bad setters
+
+
+* 0-fix logout (do a review of whole auth context)
+
+* 0-update logic for setting userGuid (signup and logic)
+
+* 0-remove auth0 logic
+
+* follow up from 100321 (need to update the auth flow that needs to happen to access the BE API)
