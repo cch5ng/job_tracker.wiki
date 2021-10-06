@@ -181,6 +181,8 @@ getting 500 error back something is wrong with idToken that gets passed
 
 getCompanies() call keeps returning 500 err but seems like the body is getting passed as expected
 
+Error: First argument to verifyIdToken() must be a Firebase ID token string.
+
 ------
 
 #### resc
