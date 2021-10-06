@@ -166,3 +166,9 @@ index.js:1 error TypeError: Failed to execute 'fetch' on 'Window': Request with 
     at Events.js:152
 
 ```
+
+------
+
+#### resc
+
+https://stackoverflow.com/questions/57763991/initializeapp-when-adding-firebase-to-app-and-to-server
