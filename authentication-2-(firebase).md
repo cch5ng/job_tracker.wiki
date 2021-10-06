@@ -177,6 +177,10 @@ Request URL: http://localhost:3000/api/company/all/<uguid>
 getting 500 error back something is wrong with idToken that gets passed
 ```
 
+**stuck 2p**
+
+getCompanies() call keeps returning 500 err but seems like the body is getting passed as expected
+
 ------
 
 #### resc
