@@ -183,6 +183,8 @@ getCompanies() call keeps returning 500 err but seems like the body is getting p
 
 Error: First argument to verifyIdToken() must be a Firebase ID token string.
 
+try moving the fetch over to the Events component (then need other helpers to update the company Dict in the context file)
+
 ------
 
 #### resc
