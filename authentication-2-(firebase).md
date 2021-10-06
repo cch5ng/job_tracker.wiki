@@ -170,6 +170,13 @@ Uncaught TypeError: Cannot read properties of undefined (reading 'name')
 
 ```
 
+another
+
+```
+Request URL: http://localhost:3000/api/company/all/<uguid>
+getting 500 error back something is wrong with idToken that gets passed
+```
+
 ------
 
 #### resc
