@@ -103,3 +103,66 @@ follow up items
 * 0-remove auth0 logic
 
 * follow up testing (make sure nothing broke after removing auth0)
+
+------
+
+### 100721
+
+```
+index.js:1 error TypeError: Failed to execute 'fetch' on 'Window': Request with GET/HEAD method cannot have body.
+    at Events.js:127
+console.<computed> @ index.js:1
+(anonymous) @ Events.js:143
+Promise.catch (async)
+(anonymous) @ Events.js:143
+Promise.then (async)
+callSecureApi @ Events.js:112
+(anonymous) @ Events.js:192
+Promise.then (async)
+(anonymous) @ Events.js:190
+Promise.then (async)
+(anonymous) @ Events.js:188
+invokePassiveEffectCreate @ react-dom.development.js:23487
+callCallback @ react-dom.development.js:3945
+invokeGuardedCallbackDev @ react-dom.development.js:3994
+invokeGuardedCallback @ react-dom.development.js:4056
+flushPassiveEffectsImpl @ react-dom.development.js:23574
+unstable_runWithPriority @ scheduler.development.js:646
+runWithPriority$1 @ react-dom.development.js:11276
+flushPassiveEffects @ react-dom.development.js:23447
+(anonymous) @ react-dom.development.js:23324
+workLoop @ scheduler.development.js:590
+flushWork @ scheduler.development.js:545
+performWorkUntilDeadline @ scheduler.development.js:157
+index.js:1 error TypeError: Failed to execute 'fetch' on 'Window': Request with GET/HEAD method cannot have body.
+    at getJobsForUser (jobs-context.js:14)
+    at Events.js:149
+console.<computed> @ index.js:1
+(anonymous) @ jobs-context.js:26
+Promise.catch (async)
+getJobsForUser @ jobs-context.js:24
+(anonymous) @ Events.js:149
+Promise.then (async)
+callSecureApi @ Events.js:112
+(anonymous) @ Events.js:192
+Promise.then (async)
+(anonymous) @ Events.js:190
+Promise.then (async)
+(anonymous) @ Events.js:188
+invokePassiveEffectCreate @ react-dom.development.js:23487
+callCallback @ react-dom.development.js:3945
+invokeGuardedCallbackDev @ react-dom.development.js:3994
+invokeGuardedCallback @ react-dom.development.js:4056
+flushPassiveEffectsImpl @ react-dom.development.js:23574
+unstable_runWithPriority @ scheduler.development.js:646
+runWithPriority$1 @ react-dom.development.js:11276
+flushPassiveEffects @ react-dom.development.js:23447
+(anonymous) @ react-dom.development.js:23324
+workLoop @ scheduler.development.js:590
+flushWork @ scheduler.development.js:545
+performWorkUntilDeadline @ scheduler.development.js:157
+index.js:1 error TypeError: Failed to execute 'fetch' on 'Window': Request with GET/HEAD method cannot have body.
+    at getCompanies (company-context.js:14)
+    at Events.js:152
+
+```
