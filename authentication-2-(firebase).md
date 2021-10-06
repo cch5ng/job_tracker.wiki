@@ -165,6 +165,9 @@ index.js:1 error TypeError: Failed to execute 'fetch' on 'Window': Request with 
     at getCompanies (company-context.js:14)
     at Events.js:152
 
+
+Uncaught TypeError: Cannot read properties of undefined (reading 'name')
+
 ```
 
 ------
