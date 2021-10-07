@@ -108,6 +108,9 @@ follow up items
 
 ### 100721
 
+4p > 0-need to refactor event and job apis (wrap logic with the fb admin auth idToken check)
+
+
 X-(fixed) 3 items
 
 ```
