@@ -108,6 +108,8 @@ follow up items
 
 ### 100721
 
+X-(fixed) 3 items
+
 ```
 index.js:1 error TypeError: Failed to execute 'fetch' on 'Window': Request with GET/HEAD method cannot have body.
     at Events.js:127
@@ -170,7 +172,7 @@ Uncaught TypeError: Cannot read properties of undefined (reading 'name')
 
 ```
 
-another
+X-(fixed) another 
 
 ```
 Request URL: http://localhost:3000/api/company/all/<uguid>
@@ -179,7 +181,7 @@ getting 500 error back something is wrong with idToken that gets passed
 
 **stuck 2p**
 
-getCompanies() call keeps returning 500 err but seems like the body is getting passed as expected
+X-(fixed) getCompanies() call keeps returning 500 err but seems like the body is getting passed as expected
 
 Error: First argument to verifyIdToken() must be a Firebase ID token string.
 
