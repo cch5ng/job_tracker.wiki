@@ -1,5 +1,11 @@
 ## todo
 
+* BE refactor api auth followup
+
+   * refactor event
+
+   * refactor job
+
 * clean up login
 
    * validation
