@@ -6,6 +6,8 @@
 
    * refactor job
 
+   * hide job error
+
 * clean up login
 
    * validation
