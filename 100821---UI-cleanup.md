@@ -6,7 +6,7 @@
 
    * refactor job
 
-   * hide job error
+   * hide job error (auth error)
 
    * seems like on create company, it is actually creating a duplicate job (with same name too)
 
