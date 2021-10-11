@@ -8,6 +8,8 @@
 
    * hide job error
 
+   * seems like on create company, it is actually creating a duplicate job (with same name too)
+
 * clean up login
 
    * validation
