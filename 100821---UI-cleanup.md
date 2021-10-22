@@ -23,3 +23,9 @@
 * review component organization, see if there is anything to remove/reorganize
 
 * clean up console warnings
+
+------
+
+## resc
+
+https://regexr.com/
